@@ -1,298 +1,836 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
+<html lang="en"><head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kamsi Ben Chiobi | Strategy, Operations and AI Governance</title>
-<meta name="description" content="Business Analyst in Washington, DC working across strategy, operations and AI governance. Portfolio, experience and live project demos.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta name="description" content="Business Analyst in Washington, DC working across strategy, operations and AI governance.">
+<style>/* Modernist — design-system tokens and component classes. This file is the source of truth for the system's look; retune it here and see readme.md. */
+/* vietnamese */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("assets/archivo-a.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("assets/archivo-b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("assets/archivo-c.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("assets/archivo-a.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("assets/archivo-b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("assets/archivo-c.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("assets/archivo-a.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("assets/archivo-b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("assets/archivo-c.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+
+:root {
+  --color-bg: #f3f2f2;
+  --color-surface: #eae9e9;
+  --color-text: #201e1d;
+  --color-accent: #ec3013;
+  --color-accent-2: #e15b47;
+  --color-divider: color-mix(in srgb, #201e1d 40%, transparent);
+
+  /* Tonal ramps — generated in OKLCH on one shared lightness scale, so the
+     same step of any role matches the others in visual value. */
+  --color-neutral-100: #f8f4f4;
+  --color-neutral-200: #eae7e7;
+  --color-neutral-300: #d7d3d3;
+  --color-neutral-400: #bab6b6;
+  --color-neutral-500: #9b9797;
+  --color-neutral-600: #7d7979;
+  --color-neutral-700: #605d5d;
+  --color-neutral-800: #444141;
+  --color-neutral-900: #2d2b2b;
+
+  --color-accent-100: #fff2ef;
+  --color-accent-200: #ffe0d9;
+  --color-accent-300: #ffc4b8;
+  --color-accent-400: #ff9783;
+  --color-accent-500: #ff563c;
+  --color-accent-600: #dd2b0f;
+  --color-accent-700: #ae1800;
+  --color-accent-800: #7c1405;
+  --color-accent-900: #4d170e;
+
+  --color-accent-2-100: #fff2ef;
+  --color-accent-2-200: #ffe0da;
+  --color-accent-2-300: #ffc4b9;
+  --color-accent-2-400: #ff9784;
+  --color-accent-2-500: #ef6853;
+  --color-accent-2-600: #c94b39;
+  --color-accent-2-700: #9e3526;
+  --color-accent-2-800: #71261b;
+  --color-accent-2-900: #471d16;
+
+  --font-heading: "Archivo", system-ui, sans-serif;
+  --font-heading-weight: 800;
+  --font-body: "Archivo", system-ui, sans-serif;
+
+  --space-1: 4.0px;
+  --space-2: 8.0px;
+  --space-3: 12.0px;
+  --space-4: 16.0px;
+  --space-6: 24.0px;
+  --space-8: 32.0px;
+
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+
+  /* Elevation — derived from the ground: soft ink-tinted shadows on a
+     light theme, a hairline edge + ambient darkness on a dark one. */
+  --shadow-sm: 0 1px 2px color-mix(in srgb, #2d2b2b 14%, transparent);
+  --shadow-md: 0 3px 10px color-mix(in srgb, #2d2b2b 16%, transparent);
+  --shadow-lg: 0 12px 32px color-mix(in srgb, #2d2b2b 22%, transparent);
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: var(--font-heading-weight); }
+
+.grayscale{filter:grayscale(1) contrast(1.08)}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   Components — built with the tokens above. Plain CSS
+   on plain HTML: no JavaScript, no build step. Each class is documented in
+   readme.md and demonstrated in foundations/ and components/.
+   ══════════════════════════════════════════════════════════════════════ */
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-size: 15px; line-height: 1.55; font-weight: 400; }
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading); font-weight: var(--font-heading-weight);
+  line-height: 1.12; letter-spacing: -0.015em; margin: 0 0 var(--space-2);
+}
+h1 { font-size: 42px; }
+h2 { font-size: 32px; }
+h3 { font-size: 25px; }
+h4 { font-size: 20px; }
+h5 { font-size: 16px; }
+h6 { font-size: 13px; }
+h6 { letter-spacing: 0.08em; text-transform: uppercase; }
+p { margin: 0 0 var(--space-3); }
+a { color: var(--color-accent); text-underline-offset: 3px; }
+img { display: block; max-width: 100%; }
+figure { margin: 0; }
+figcaption {
+  font-size: 11px; margin-top: var(--space-1);
+  color: color-mix(in srgb, var(--color-text) 55%, transparent);
+}
+.text-muted { color: color-mix(in srgb, var(--color-text) 55%, transparent); }
+:focus { outline: none; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+::selection { background: color-mix(in srgb, var(--color-accent) 30%, transparent); }
+
+/* — rules — */
+.hr {
+  height: 2px; border: 0; margin: var(--space-4) 0;
+  background: var(--color-divider);
+}
+
+/* — buttons — */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  cursor: pointer; text-decoration: none;
+  font-family: var(--font-heading); font-weight: var(--font-heading-weight);
+  font-size: 14px; line-height: 1.2; color: var(--color-text); /* matches the .input's 14px —
+     the pair sits side by side in sign-up rows */
+  background: transparent; border: 1px solid transparent;
+  padding: var(--space-2) calc(var(--space-3) * 1.2);
+  border-radius: var(--radius-md);
+}
+.btn svg { display: block; }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.btn-primary { background: var(--color-accent); color: var(--color-bg); }
+.btn-primary:hover { background: var(--color-accent-600); }
+.btn-primary:active { background: var(--color-accent-700); }
+.btn-secondary { border-color: var(--color-divider); }
+.btn-secondary:hover { background: color-mix(in srgb, var(--color-text) 7%, transparent); }
+.btn-secondary:active { background: color-mix(in srgb, var(--color-text) 14%, transparent); }
+.btn-ghost { color: var(--color-accent); padding-inline: var(--space-1); }
+.btn-ghost:hover { background: color-mix(in srgb, var(--color-accent) 10%, transparent); }
+.btn-ghost:active { background: color-mix(in srgb, var(--color-accent) 18%, transparent); }
+.btn-icon { width: 36px; height: 36px; padding: 0; }
+.btn-block { width: 100%; margin-top: var(--space-2); justify-content: flex-start; text-align: left; }
+
+/* — forms — */
+.field > label {
+  display: block; font-size: 12px; margin-bottom: 5px;
+  color: color-mix(in srgb, var(--color-text) 70%, transparent);
+}
+.input {
+  width: 100%; min-height: 36px; padding: 6px 10px; font: inherit;
+  font-size: 14px; color: var(--color-text); caret-color: var(--color-accent);
+  background: var(--color-surface);
+  border: 1px solid var(--color-divider); border-radius: var(--radius-md);
+}
+.input:hover { border-color: color-mix(in srgb, var(--color-text) 45%, transparent); }
+.input:focus-visible { border-color: var(--color-accent); outline-offset: 0; }
+textarea.input { min-height: 90px; resize: vertical; }
+.radio { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; font-size: 14px; }
+.radio input, .seg-opt input {
+  position: absolute; opacity: 0; width: 0; height: 0; pointer-events: none;
+}
+.radio .dot {
+  width: 16px; height: 16px; flex: none; border-radius: 50%;
+  border: 1.5px solid var(--color-divider);
+}
+.radio:hover .dot { border-color: var(--color-accent); }
+.radio input:checked + .dot {
+  border-color: var(--color-accent); background: var(--color-accent);
+  box-shadow: inset 0 0 0 4px var(--color-bg);
+}
+.radio input:focus-visible + .dot { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+.seg {
+  display: inline-flex; overflow: hidden;
+  border: 1px solid var(--color-divider); border-radius: var(--radius-md);
+}
+.seg-opt {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 7px 12px; font-size: 13px; cursor: pointer;
+}
+.seg-opt + .seg-opt { border-left: 1px solid var(--color-divider); }
+.seg-opt:has(input:checked) { background: var(--color-accent); color: var(--color-bg); }
+.seg-opt:not(:has(input:checked)):hover { background: color-mix(in srgb, var(--color-text) 7%, transparent); }
+.seg-opt:has(input:focus-visible) { outline: 2px solid var(--color-accent); outline-offset: -2px; }
+
+/* — cards — */
+.card {
+  display: flex; flex-direction: column; gap: var(--space-2);
+  padding: var(--space-3); border-radius: var(--radius-md); background: var(--color-surface);
+}
+.card-kicker { font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-accent); }
+.card-title {
+  font-family: var(--font-heading); font-weight: var(--font-heading-weight);
+  font-size: 17px; line-height: 1.2;
+}
+.card-body { margin: 0; font-size: 13px; opacity: 0.8; flex: 1; }
+.card-meta {
+  display: flex; align-items: center; gap: 6px; font-size: 11px;
+  color: color-mix(in srgb, var(--color-text) 50%, transparent);
+}
+.elev-sm { box-shadow: var(--shadow-sm); }
+.elev-md { box-shadow: var(--shadow-md); }
+.elev-lg { box-shadow: var(--shadow-lg); }
+
+/* — tags — */
+.tag {
+  display: inline-flex; align-items: center; font-size: 11px;
+  letter-spacing: 0.02em; padding: 3px 10px;
+  border-radius: calc(var(--radius-md) * 0.75);
+}
+.tag-accent { background: var(--color-accent-100); color: var(--color-accent-800); }
+.tag-accent-2 { background: var(--color-accent-2-100); color: var(--color-accent-2-800); }
+.tag-neutral { background: var(--color-neutral-100); color: var(--color-neutral-800); }
+.tag-outline { border: 1px solid var(--color-accent); color: var(--color-accent); }
+
+/* — navigation — */
+.nav {
+  display: flex; align-items: center; gap: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 2px solid var(--color-divider);
+}
+.nav-brand {
+  font-family: var(--font-heading); font-weight: var(--font-heading-weight);
+  font-size: 18px; margin-right: auto;
+}
+.nav a { color: inherit; text-decoration: none; font-size: 14px; }
+.nav a:hover, .nav a[aria-current='page'] { color: var(--color-accent); }
+
+/* — tables — */
+.table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.table th {
+  text-align: left; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+  color: color-mix(in srgb, var(--color-text) 60%, transparent);
+  padding: var(--space-2); border-bottom: 2px solid var(--color-divider);
+}
+.table td {
+  padding: var(--space-2);
+  border-bottom: 1px solid var(--color-divider);
+}
+.table tbody tr:hover { background: color-mix(in srgb, var(--color-text) 4%, transparent); }
+
+/* — dialog — */
+.dialog-backdrop {
+  position: fixed; inset: 0; display: grid; place-items: center;
+  padding: var(--space-4);
+  background: color-mix(in srgb, var(--color-neutral-900) 50%, transparent);
+}
+.dialog {
+  width: min(440px, 100%); display: flex; flex-direction: column; gap: var(--space-3);
+  padding: var(--space-4); border-radius: var(--radius-lg);
+  background: var(--color-surface); box-shadow: var(--shadow-lg);
+}
+.dialog-title {
+  font-family: var(--font-heading); font-weight: var(--font-heading-weight);
+  font-size: 20px;
+}
+.dialog-body { font-size: 14px; opacity: 0.85; }
+.dialog-actions { display: flex; justify-content: flex-end; gap: var(--space-2); margin-top: var(--space-2); }
+
+</style>
+
 <style>
-  :root{
-    --bg:#f6f7fb; --surface:#fff; --ink:#111827; --muted:#5b6472; --line:#e5e7eb;
-    --accent:#4338ca; --accent-soft:#eef2ff; --ok:#15803d; --ok-soft:#f0fdf4;
-    --radius:14px; --max:1040px;
+  .wrap{max-width:1080px;margin:0 auto;padding:0 32px}
+  .icon{width:16px;height:16px;flex:none}
+  .tagrow{display:flex;flex-wrap:wrap;gap:8px}
+  .proj-card{padding:24px;display:flex;flex-direction:column;gap:10px}
+  .exp-card{padding:24px 0;display:flex;flex-direction:column;gap:8px}
+  .exp-card + .exp-card{border-top:2px solid var(--color-divider)}
+  .skill-col{display:flex;flex-direction:column;gap:10px}
+  .contact-row{display:flex;align-items:center;gap:8px;font-size:14px}
+  .nav-links{display:flex;gap:24px}
+  section{padding:64px 0}
+  h6.eyebrow{color:var(--color-accent);margin-bottom:var(--space-2)}
+  .topbar{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--color-accent);padding:10px 32px;border-bottom:2px solid var(--color-divider)}
+  .stack-row{display:flex;flex-wrap:wrap;gap:10px}
+  .stack-chip{display:flex;align-items:center;gap:8px;padding:8px 12px;text-decoration:none;color:var(--color-text);font-size:13px;border:2px solid var(--color-divider)}
+  .stack-chip .mono{width:22px;height:22px;flex:none;display:grid;place-items:center;font-size:10px;font-weight:700;background:var(--color-accent-100);color:var(--color-accent-800)}
+  .cert-row{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:16px 0}
+  .cert-row + .cert-row{border-top:2px solid var(--color-divider)}
+  .cert-link{color:var(--color-accent);text-decoration:none;flex:none;margin-top:4px}
+  .contact-list{display:flex;flex-direction:column}
+  .contact-list-row{display:flex;justify-content:space-between;padding:14px 0;font-size:14px}
+  .contact-list-row + .contact-list-row{border-top:2px solid var(--color-divider)}
+  .contact-list-row a{color:var(--color-text)}
+  .reveal{opacity:0;transform:translateY(var(--reveal-y,24px)) translateX(var(--reveal-x,0)) scale(var(--reveal-scale,1));transition:opacity var(--reveal-ms,600ms) ease,transform var(--reveal-ms,600ms) ease}
+  .reveal.in{opacity:1;transform:translateY(0) translateX(0) scale(1)}
+
+  .proj-card{position:relative;transition:transform .25s ease,box-shadow .25s ease}
+  .proj-card:hover{transform:translateY(-4px)}
+  .card-num{position:absolute;top:14px;right:16px;font-family:var(--font-heading);font-size:26px;font-weight:700;line-height:1;pointer-events:none}
+  .card-num.cmyk-num{font-size:20px;top:16px;right:18px}
+  .stagger-item{opacity:0;transform:translateY(22px) scale(var(--reveal-scale,1));transition:opacity var(--reveal-ms,600ms) ease,transform var(--reveal-ms,600ms) ease}
+  .stagger-item.in{opacity:1;transform:translateY(0) scale(1)}
+
+  .accordion{display:flex;flex-direction:column}
+  .accordion-item{border-top:2px solid var(--color-divider)}
+  .accordion-item:last-child{border-bottom:2px solid var(--color-divider)}
+  .acc-num{font-family:var(--font-heading);font-size:22px;font-weight:700;flex:none;width:32px}
+  .accordion-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+  .accordion-body>div{overflow:hidden}
+  .accordion-item.open .accordion-body{grid-template-rows:1fr}
+  .accordion-item.open .chevron,.accordion-item.open svg[stroke]{transform:rotate(180deg)}
+
+  @keyframes click-ripple{from{transform:scale(0);opacity:.55}to{transform:scale(1);opacity:0}}
+  @keyframes click-pulse{0%{transform:scale(.3);opacity:.85}70%{opacity:.35}100%{transform:scale(2.4);opacity:0}}
+
+  @media (max-width:900px){
+    .wrap{padding:0 24px}
+    section{padding:48px 0}
+    #hero .wrap{grid-template-columns:1fr!important;gap:32px!important}
+    #hero .grayscale{max-width:320px;margin:0 auto}
+    h1{font-size:40px!important}
+    #hero p[style*="font-size:18px"]{font-size:16px!important}
+    #hero div[style*="display:flex;gap:12px"]{margin-top:32px!important}
+    #education .wrap>div{grid-template-columns:1fr!important}
+    #skills .wrap>div[style*="grid-template-columns:repeat(3"]{grid-template-columns:1fr!important;gap:20px!important}
+    .nav{flex-wrap:wrap;row-gap:10px;justify-content:center}
+    .nav-brand{display:none}
+    .nav-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 18px}
   }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
-  a{color:var(--accent);text-decoration:none}
-  a:hover{text-decoration:underline}
-  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-
-  /* nav */
-  nav{position:sticky;top:0;z-index:10;background:rgba(246,247,251,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;flex-wrap:wrap}
-  .brand{font-weight:700;color:var(--ink)}
-  .links{display:flex;gap:20px;flex-wrap:wrap;font-size:14px}
-  .links a{color:var(--muted)}
-  .links a:hover{color:var(--ink);text-decoration:none}
-
-  /* hero */
-  header.hero{padding:72px 0 48px}
-  .eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
-  h1{font-size:clamp(34px,6vw,54px);line-height:1.08;letter-spacing:-.02em;margin:0 0 16px;font-weight:800}
-  .lede{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:720px;margin:0 0 28px}
-  .cta{display:flex;gap:12px;flex-wrap:wrap}
-  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
-  .btn:hover{text-decoration:none;border-color:#c7cbd4}
-  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
-  .btn.primary:hover{background:#3730a3}
-  .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:40px}
-  .fact{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
-  .fact b{display:block;font-size:24px;letter-spacing:-.01em}
-  .fact span{font-size:13.5px;color:var(--muted);line-height:1.4;display:block}
-
-  /* sections */
-  section{padding:56px 0;border-top:1px solid var(--line)}
-  h2{font-size:28px;letter-spacing:-.01em;margin:0 0 8px}
-  .sub{color:var(--muted);margin:0 0 28px;max-width:720px}
-
-  /* projects */
-  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:10px}
-  .card h3{margin:0;font-size:19px}
-  .card p{margin:0;color:var(--muted);font-size:15px}
-  .tag{align-self:flex-start;display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
-  .tag.real{background:var(--ok-soft);color:var(--ok)}
-  .card ul{margin:2px 0 0;padding-left:18px;font-size:14.5px}
-  .card li{margin:2px 0}
-  .card .stack{font-size:13px;color:var(--muted)}
-  .card .actions{margin-top:auto;display:flex;gap:16px;font-weight:600;font-size:14.5px;padding-top:6px}
-  .note{font-size:14px;color:var(--muted);margin-top:18px}
-
-  /* experience */
-  .job{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
-  .job:last-child{border-bottom:none}
-  .job .when{color:var(--muted);font-size:14px}
-  .job .when b{display:block;color:var(--ink);font-size:15px}
-  .job h3{margin:0 0 2px;font-size:18px}
-  .job .org{color:var(--muted);font-size:14.5px;margin:0 0 8px}
-  .job ul{margin:0;padding-left:18px}
-  .job li{margin:3px 0}
-
-  /* skills + education */
-  .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-  .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-  .panel h3{margin:0 0 10px;font-size:17px}
-  .panel dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;font-size:15px}
-  .panel dt{font-weight:600}
-  .panel dd{margin:0;color:var(--muted)}
-  .panel p{margin:0 0 10px;font-size:15px}
-  .panel p:last-child{margin-bottom:0}
-  .panel .muted{color:var(--muted)}
-
-  /* contact */
-  .contact{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-  .contact h2{margin:0 0 4px}
-  .contact p{margin:0;color:var(--muted)}
-  footer{padding:28px 0 40px;color:var(--muted);font-size:13.5px}
-
-  @media (max-width:760px){
-    header.hero{padding:48px 0 32px}
-    .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .grid,.cols{grid-template-columns:minmax(0,1fr)}
-    .job{grid-template-columns:minmax(0,1fr);gap:6px}
-    .links{gap:14px}
+  @media (max-width:640px){
+    .topbar{flex-direction:column;gap:4px;padding:12px 20px 14px}
+    .nav{margin-top:2px}
+    .wrap{padding:0 18px}
+    section{padding:36px 0}
+    h1{font-size:32px!important}
+    h2{font-size:26px}
+    .nav{padding-top:14px;padding-bottom:14px;flex-direction:column;align-items:center;text-align:center;gap:10px}
+    .nav-brand{margin-right:0!important;margin-left:0!important;display:none}
+    .nav-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 16px}
+    .nav a{font-size:13px;white-space:nowrap}
+    .nav-brand{font-size:15px}
+    .exp-card > div[style*="justify-content:space-between"]{flex-direction:column;align-items:flex-start;gap:2px}
+    .cert-row{flex-direction:column;gap:6px}
+    .cert-link{margin-top:0}
+    .contact-list-row{flex-direction:column;align-items:flex-start;gap:2px}
+    .stack-row{gap:8px}
+    .stack-chip{font-size:12px;padding:6px 10px}
+    #hero div[style*="display:flex;gap:12px"]{margin-top:32px!important;flex-direction:column}
+    #hero .btn{width:100%;text-align:center}
   }
+</style>
+<style>
+  .tab-panel{display:none}
+  .tab-panel.active{display:block}
+  .nav a[aria-current='page']{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+  .hero-photo{width:100%;height:100%;object-fit:cover;display:block}
+  .tagline{font-size:18px;max-width:520px;margin:6px 0 0}
+  .stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .stat{padding:20px;border:2px solid var(--color-divider)}
+  .stat b{display:block;font-family:var(--font-heading);font-size:30px;line-height:1.1;color:var(--color-accent)}
+  .stat span{display:block;font-size:13px;opacity:.75;margin-top:6px;line-height:1.45}
+  .proj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .proj-card ul{margin:0;padding-left:18px;font-size:14px;line-height:1.65}
+  .proj-links{display:flex;gap:18px;margin-top:auto;padding-top:6px;font-size:14px;font-weight:600}
+  .proj-links a{color:var(--color-accent);text-decoration:none}
+  .proj-links a:hover{text-decoration:underline}
+  .next-link{display:inline-block;margin-top:36px;font-weight:600;color:var(--color-accent);text-decoration:none}
+  .next-link:hover{text-decoration:underline}
+  .note{font-size:13px;opacity:.7;max-width:720px;margin-top:20px}
+  @media (max-width:900px){.stat-grid{grid-template-columns:repeat(2,1fr)}.proj-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
+<div class="topbar"><span>Washington, DC</span><span id="clock"></span></div>
+<header class="nav wrap" style="padding-top:22px;padding-bottom:22px;border-bottom:2px solid var(--color-divider)">
+  <span class="nav-brand">KAMSI BEN CHIOBI</span>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#impact">Impact</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-<nav aria-label="Main">
-  <div class="wrap">
-    <a class="brand" href="#top">Kamsi Ben Chiobi</a>
-    <div class="links">
-      <a href="#work">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
+<main>
+
+<!-- ABOUT -->
+<div class="tab-panel" id="tab-about">
+<section id="hero" class="reveal">
+  <div class="wrap" style="display:grid;grid-template-columns:1.3fr 0.9fr;gap:48px;align-items:center">
+    <div>
+      <h1 style="font-size:52px;margin-bottom:14px">Kamsi Ben Chiobi</h1>
+      <p class="tagline">Strategy, operations and AI governance, grounded in data.</p>
+      <p style="font-size:14px;opacity:.65;margin-top:10px">Washington, DC</p>
+      <div style="display:flex;gap:12px;margin-top:20px;flex-wrap:wrap">
+        <a class="btn btn-primary" href="mailto:kamsibenchiobi@gmail.com">Email me</a>
+        <a class="btn btn-secondary" href="https://linkedin.com/in/kamsibenchiobi" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-secondary" href="https://github.com/K-B-C-04" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="grayscale" style="width:100%;aspect-ratio:4/5">
+      <img class="hero-photo" src="assets/headshot.jpg" alt="Portrait of Kamsi Ben Chiobi">
     </div>
   </div>
-</nav>
+</section>
 
-<main id="top">
-  <header class="hero">
-    <div class="wrap">
-      <p class="eyebrow">Business Analyst · Washington, DC</p>
-      <h1>Strategy, operations and AI governance, grounded in data.</h1>
-      <p class="lede">I'm a Business Analyst with 4+ years at Appian, using operations data to shape staffing, process and AI rollout decisions. I co-founded a DC events business and I'm pursuing a STEM Master of Public Policy in Tech &amp; AI Policy at American University.</p>
-      <div class="cta">
-        <a class="btn primary" href="#work">See my projects</a>
-        <a class="btn" href="mailto:kamsibenchiobi@gmail.com">Email me</a>
-        <a class="btn" href="https://linkedin.com/in/kamsibenchiobi">LinkedIn</a>
-        <a class="btn" href="https://github.com/K-B-C-04">GitHub</a>
-      </div>
-      <div class="facts">
-        <div class="fact"><b>~1,000</b><span>more requests closed in H1 2026 after I launched ops dashboards</span></div>
-        <div class="fact"><b>2,000+</b><span>employees served by Ask Appian AI, which I co-developed</span></div>
-        <div class="fact"><b>50+</b><span>business applications I manage releases for, across 13 environments</span></div>
-        <div class="fact"><b>652</b><span>tickets sold across 11 Outside Collective events</span></div>
-      </div>
+<div class="hr" style="margin:0"></div>
+
+<section id="about-me" class="reveal">
+  <div class="wrap">
+    <h6 class="eyebrow">ABOUT</h6>
+    <h2 style="max-width:680px">From business analysis to AI strategy.</h2>
+    <p style="max-width:700px;font-size:16px">I'm a Business Analyst at Appian, where I use operations data to shape department strategy, help roll out AI across the company and keep the controls around it sound. I'm pursuing a STEM Master of Public Policy in Tech &amp; AI Policy at American University, and I co-founded Outside Collective, a DC events business I run on data.</p>
+    <p style="max-width:700px;font-size:16px;opacity:.8">Looking for strategy and operations, AI transformation and AI governance roles in DC or remote.</p>
+  </div>
+</section>
+
+<div class="hr" style="margin:0"></div>
+
+<section id="highlights" class="reveal">
+  <div class="wrap">
+    <h6 class="eyebrow">AT A GLANCE</h6>
+    <div class="stat-grid" style="margin-top:12px">
+      <div class="stat stagger-item"><b>~1,000</b><span>more requests closed in H1 2026 after I launched ops dashboards</span></div>
+      <div class="stat stagger-item"><b>2,000+</b><span>employees served by Ask Appian AI, which I co-developed</span></div>
+      <div class="stat stagger-item"><b>90+</b><span>incidents and issues tracked in the Gemini rollout risk dashboard</span></div>
+      <div class="stat stagger-item"><b>652</b><span>tickets sold across 11 Outside Collective events</span></div>
     </div>
-  </header>
+    <a class="next-link" href="#experience">See my experience →</a>
+  </div>
+</section>
+</div>
 
-  <section id="work">
-    <div class="wrap">
-      <h2>Projects</h2>
-      <p class="sub">Live dashboards and the analysis behind them. Each one shows how I take messy operational data to a decision someone can act on.</p>
-      <div class="grid">
-        <article class="card">
-          <span class="tag real">Real business</span>
-          <h3>Outside Collective Performance</h3>
-          <p>How a DC community events business grows: funnel, conversion, retention and content.</p>
-          <ul>
-            <li>9.8% of event-page visits convert to tickets</li>
-            <li>Returning buyers grew from 7% to 25%</li>
-            <li>Capped events fill to 88%</li>
-          </ul>
-          <span class="stack">Python · pandas · Chart.js · Posh and Instagram data</span>
-          <div class="actions"><a href="https://k-b-c-04.github.io/outside-collective-dashboard/">Live dashboard</a><a href="https://github.com/K-B-C-04/outside-collective-dashboard">Code</a></div>
-        </article>
-        <article class="card">
-          <span class="tag">Strategy · AI governance</span>
-          <h3>AI Adoption &amp; Enablement</h3>
-          <p>Scaling an internal AI assistant: adoption, knowledge-base coverage, risk-tier controls and a phased rollout plan.</p>
-          <ul>
-            <li>Adoption tracking by department</li>
-            <li>Controls tracker for high-risk topics</li>
-            <li>A Wave 1 plan that lifts topic coverage from 51% to 84%</li>
-          </ul>
-          <span class="stack">Python · Chart.js · strategy brief</span>
-          <div class="actions"><a href="https://k-b-c-04.github.io/ai-adoption-enablement/">Live dashboard</a><a href="https://github.com/K-B-C-04/ai-adoption-enablement">Code</a></div>
-        </article>
-        <article class="card">
-          <span class="tag">Operations</span>
-          <h3>Workforce Lifecycle Operations</h3>
-          <p>Onboarding, offboarding and contractor operations in one view: capacity, lead time, asset risk and vendor strategy.</p>
-          <ul>
-            <li>Workload concentration by analyst</li>
-            <li>Remote vs. on-site lead-time gaps</li>
-            <li>Vendor concentration risk</li>
-          </ul>
-          <span class="stack">Python · Chart.js · ops brief</span>
-          <div class="actions"><a href="https://k-b-c-04.github.io/workforce-lifecycle-ops/">Live dashboard</a><a href="https://github.com/K-B-C-04/workforce-lifecycle-ops">Code</a></div>
-        </article>
-        <article class="card">
-          <span class="tag">Operations · analytics</span>
-          <h3>Support Operations Trends</h3>
-          <p>Finding the blockers behind support tickets, tracing them to their source and routing them to the team that can fix them.</p>
-          <ul>
-            <li>Trend detection from ticket text</li>
-            <li>Rules tag 89% of tickets at 94.5% accuracy</li>
-            <li>Misrouting traced as a hidden downtime cost</li>
-          </ul>
-          <span class="stack">Google Apps Script · Sheets · Gemini · SQL · Python</span>
-          <div class="actions"><a href="https://k-b-c-04.github.io/support-operations-trends/">Findings</a><a href="https://github.com/K-B-C-04/support-operations-trends">Code</a></div>
-        </article>
-      </div>
-      <p class="note">The three work projects are my methods, rebuilt on synthetic data for a fictional company so I can show the work without sharing anything confidential. Outside Collective uses real event data, with financials kept private.</p>
-    </div>
-  </section>
-
-  <section id="experience">
-    <div class="wrap">
-      <h2>Experience</h2>
-      <div class="job">
-        <div class="when"><b>Jul 2022 to present</b>McLean, VA</div>
-        <div>
+<!-- EXPERIENCE -->
+<div class="tab-panel" id="tab-experience">
+<section id="experience" class="reveal">
+  <div class="wrap">
+    <h6 class="eyebrow">EXPERIENCE</h6>
+    <h2 style="margin-bottom:8px">Work history</h2>
+    <div>
+      <div class="exp-card">
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
           <h3>Business Analyst</h3>
-          <p class="org">Appian Corporation</p>
-          <ul>
-            <li>Launched ops dashboards (volume, SLA, escalations) that now guide staffing; ~1,000 more requests closed in H1 2026.</li>
-            <li>Co-wrote the employee AI usage policy with Legal; run AI license access for the enterprise rollout.</li>
-            <li>Co-developed Ask Appian AI, an internal assistant that answers product questions for 2,000+ employees.</li>
-            <li>Built the risk dashboard tracking every incident and issue tied to the enterprise Gemini rollout.</li>
-            <li>Built audit metrics for a SOX access review and supported CMMC compliance.</li>
-            <li>Manage releases for 50+ business applications across 13 environments; diagnosed and fixed 300+ workflow failures in 2025.</li>
-            <li>Traced and recovered a $30K order stuck in a quote-to-order workflow.</li>
-          </ul>
+          <span class="text-muted">Jul 2022 – Present</span>
         </div>
+        <div class="card-meta">Appian Corporation · McLean, VA</div>
+        <ul style="margin:6px 0 0;padding-left:18px;font-size:14px;line-height:1.7">
+          <li>Launched ops dashboards (volume, SLA, escalations) that now guide staffing; ~1,000 more requests closed in H1 2026.</li>
+          <li>Co-wrote the employee AI usage policy with Legal; run AI access and monthly spend limits for the enterprise rollout.</li>
+          <li>Co-developed Ask Appian AI, an internal assistant that answers product questions for 2,000+ employees.</li>
+          <li>Built the risk dashboard tracking 90+ incidents and issues tied to the enterprise Gemini rollout.</li>
+          <li>Built audit metrics for a SOX access review; set up CMMC incident escalation.</li>
+          <li>Manage releases for 50+ business applications across 13 environments; diagnosed and fixed 300+ workflow failures in 2025.</li>
+        </ul>
       </div>
-      <div class="job">
-        <div class="when"><b>2026 to present</b>Washington, DC</div>
-        <div>
+      <div class="exp-card">
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
           <h3>Co-founder</h3>
-          <p class="org">Outside Collective LLC</p>
-          <ul>
-            <li>Run a DC social events business: 652 tickets sold across 11 events; returning buyers grew from 7% to 25%.</li>
-            <li>Track the lead-to-ticket funnel across Posh and Instagram: 9.8% of page visits convert; capped events fill to 88%.</li>
-          </ul>
+          <span class="text-muted">2026 – Present</span>
         </div>
+        <div class="card-meta">Outside Collective LLC · Washington, DC</div>
+        <ul style="margin:6px 0 0;padding-left:18px;font-size:14px;line-height:1.7">
+          <li>Run a DC social events business: 652 tickets sold across 11 events; returning buyers grew from 7% to 25%.</li>
+          <li>Track the lead-to-ticket funnel across Posh and Instagram: 9.8% of page visits convert; capped events fill to 88%.</li>
+        </ul>
       </div>
-      <div class="job">
-        <div class="when"><b>2025 to present</b>Washington, DC</div>
-        <div>
+      <div class="exp-card">
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
           <h3>Business Analyst, Social Impact Initiative</h3>
-          <p class="org">Appian Corporation × DC Central Kitchen</p>
-          <ul>
-            <li>Build apps and live dashboards for food security programs across every DC ward.</li>
-          </ul>
+          <span class="text-muted">2025 – Present</span>
         </div>
+        <div class="card-meta">Appian Corporation × DC Central Kitchen · Washington, DC</div>
+        <ul style="margin:6px 0 0;padding-left:18px;font-size:14px;line-height:1.7">
+          <li>Build apps and dashboards for food security programs, including the app behind the volunteer registration portal.</li>
+        </ul>
       </div>
-      <div class="job">
-        <div class="when"><b>Jan to Apr 2018</b>Abuja, Nigeria</div>
-        <div>
+      <div class="exp-card">
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
           <h3>Education Intern</h3>
-          <p class="org">Ministry of Education</p>
-          <ul>
-            <li>Collected and analyzed data on learning gaps among students displaced by insurgency.</li>
-            <li>Ran aptitude testing to place affected students and target resources.</li>
-          </ul>
+          <span class="text-muted">Jan – Apr 2018</span>
         </div>
+        <div class="card-meta">Ministry of Education · Abuja, Nigeria</div>
+        <ul style="margin:6px 0 0;padding-left:18px;font-size:14px;line-height:1.7">
+          <li>Collected and analyzed data on learning gaps among students displaced by insurgency.</li>
+          <li>Ran aptitude testing to place affected students and target resources.</li>
+        </ul>
       </div>
     </div>
-  </section>
+    <a class="next-link" href="#projects">See my projects →</a>
+  </div>
+</section>
+</div>
 
-  <section id="skills">
-    <div class="wrap">
-      <h2>Skills and education</h2>
-      <p class="sub">What I work with, and what I'm studying.</p>
-      <div class="cols">
-        <div class="panel">
-          <h3>Skills</h3>
-          <dl>
-            <dt>Analysis</dt><dd>SQL, Python (pandas, matplotlib), Excel, Looker, Tableau</dd>
-            <dt>Strategy and ops</dt><dd>KPI design, funnel and retention analysis, process mapping, Agile delivery</dd>
-            <dt>AI</dt><dd>Enterprise AI rollout and governance; Claude, Gemini, NotebookLM</dd>
-            <dt>Governance</dt><dd>AI usage policy, access governance, SOX, CMMC</dd>
-            <dt>Build</dt><dd>Appian, Google Apps Script, JavaScript, HTML, CSS, Chart.js, Git</dd>
-            <dt>Languages</dt><dd>English (native), French (fluent)</dd>
-          </dl>
-        </div>
-        <div class="panel">
-          <h3>Education</h3>
-          <p><b>Master of Public Policy (STEM), Tech &amp; AI Policy</b><br><span class="muted">American University · expected May 2028</span></p>
-          <p><b>B.S. Computer Engineering</b><br><span class="muted">University of Southern Mississippi · May 2022</span></p>
-          <h3 style="margin-top:18px">Certifications and programs</h3>
-          <p class="muted">Appian Certified Analyst · Atlassian Jira · BlueDot AI Safety, Governance &amp; AGI Strategy · McKinsey Forward · CodePath Web Development (in progress)</p>
-          <h3 style="margin-top:18px">Community</h3>
-          <p class="muted">Co-founder, Outside Collective LLC · Mentor, DC CHEC (grades 6 to 12)</p>
-        </div>
+<!-- PROJECTS -->
+<div class="tab-panel" id="tab-projects">
+<section id="projects" class="reveal">
+  <div class="wrap">
+    <h6 class="eyebrow">PROJECTS</h6>
+    <h2 style="margin-bottom:8px">Live dashboards and the analysis behind them</h2>
+    <p style="max-width:700px;font-size:16px;margin-bottom:28px">Each one takes messy operational data to a decision someone can act on.</p>
+    <div class="proj-grid">
+      <div class="card proj-card stagger-item">
+        <span class="card-num" style="color:var(--color-accent);opacity:.3">01</span>
+        <span class="tag tag-accent" style="align-self:flex-start">Real business</span>
+        <h4 style="margin:0">Outside Collective Performance</h4>
+        <p style="font-size:14px;opacity:.85;margin:0">How a DC community events business grows: funnel, conversion, retention and content.</p>
+        <ul><li>9.8% of event-page visits convert to tickets</li><li>Returning buyers grew from 7% to 25%</li><li>Capped events fill to 88%</li></ul>
+        <div class="proj-links"><a href="https://k-b-c-04.github.io/outside-collective-dashboard/" target="_blank" rel="noopener">Live dashboard</a><a href="https://github.com/K-B-C-04/outside-collective-dashboard" target="_blank" rel="noopener">Code</a></div>
+      </div>
+      <div class="card proj-card stagger-item">
+        <span class="card-num" style="color:var(--color-accent);opacity:.3">02</span>
+        <span class="tag tag-neutral" style="align-self:flex-start">Strategy · AI governance</span>
+        <h4 style="margin:0">AI Adoption &amp; Enablement</h4>
+        <p style="font-size:14px;opacity:.85;margin:0">Scaling an internal AI assistant: adoption, knowledge-base coverage, risk-tier controls and a phased rollout.</p>
+        <ul><li>Adoption tracking by department</li><li>Controls tracker for high-risk topics</li><li>A Wave 1 plan that lifts topic coverage from 51% to 84%</li></ul>
+        <div class="proj-links"><a href="https://k-b-c-04.github.io/ai-adoption-enablement/" target="_blank" rel="noopener">Live dashboard</a><a href="https://github.com/K-B-C-04/ai-adoption-enablement" target="_blank" rel="noopener">Code</a></div>
+      </div>
+      <div class="card proj-card stagger-item">
+        <span class="card-num" style="color:var(--color-accent);opacity:.3">03</span>
+        <span class="tag tag-neutral" style="align-self:flex-start">Operations strategy</span>
+        <h4 style="margin:0">Workforce Lifecycle Operations</h4>
+        <p style="font-size:14px;opacity:.85;margin:0">Onboarding, offboarding and contractor operations in one view: capacity, lead time, asset risk and vendor strategy.</p>
+        <ul><li>Workload concentration by analyst</li><li>Remote vs. on-site lead-time gaps</li><li>Vendor concentration risk</li></ul>
+        <div class="proj-links"><a href="https://k-b-c-04.github.io/workforce-lifecycle-ops/" target="_blank" rel="noopener">Live dashboard</a><a href="https://github.com/K-B-C-04/workforce-lifecycle-ops" target="_blank" rel="noopener">Code</a></div>
+      </div>
+      <div class="card proj-card stagger-item">
+        <span class="card-num" style="color:var(--color-accent);opacity:.3">04</span>
+        <span class="tag tag-neutral" style="align-self:flex-start">Operations analytics</span>
+        <h4 style="margin:0">Support Operations Trends</h4>
+        <p style="font-size:14px;opacity:.85;margin:0">Finding the blockers across business units, tracing them to their source and routing them to the team that can fix them.</p>
+        <ul><li>Trend detection from request text</li><li>Rules tag 89% of requests at 94.5% accuracy</li><li>Misrouting traced as a hidden downtime cost</li></ul>
+        <div class="proj-links"><a href="https://k-b-c-04.github.io/support-operations-trends/" target="_blank" rel="noopener">Findings</a><a href="https://github.com/K-B-C-04/support-operations-trends" target="_blank" rel="noopener">Code</a></div>
       </div>
     </div>
-  </section>
+    <p class="note">The three work projects are my methods, rebuilt on synthetic data for a fictional company so I can show the work without sharing anything confidential. Outside Collective uses real event data, with financials kept private.</p>
+    <a class="next-link" href="#impact">See my impact work →</a>
+  </div>
+</section>
+</div>
 
-  <section id="contact">
-    <div class="wrap">
-      <div class="contact">
-        <div>
-          <h2>Let's talk.</h2>
-          <p>Open to strategy and operations, AI governance and analyst roles in DC or remote.</p>
+<!-- IMPACT -->
+<div class="tab-panel" id="tab-impact">
+<section id="impact" class="reveal">
+  <div class="wrap">
+    <h6 class="eyebrow">SOCIAL IMPACT</h6>
+    <h2 style="margin-bottom:28px">Community &amp; cross-border work</h2>
+    <div class="accordion">
+      <div class="accordion-item stagger-item">
+        <button class="accordion-header" onclick="this.parentElement.classList.toggle('open')" style="all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer;padding:22px 0">
+          <div style="display:flex;align-items:center;gap:18px;min-width:0">
+            <span class="acc-num" style="color:var(--color-accent);opacity:.3">01</span>
+            <div style="min-width:0"><h4 style="margin:0">DC Central Kitchen Digital Platform</h4></div>
+          </div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px;flex:none;transition:transform .3s ease"><path d="m6 9 6 6 6-6"></path></svg>
+        </button>
+        <div class="accordion-body">
+          <div><p style="font-size:14px;opacity:.85;padding:0 0 22px;margin:0">Build apps and dashboards for DC Central Kitchen's food security programs, including the app behind its volunteer registration portal.</p></div>
         </div>
-        <div class="cta">
-          <a class="btn primary" href="mailto:kamsibenchiobi@gmail.com">kamsibenchiobi@gmail.com</a>
-          <a class="btn" href="https://linkedin.com/in/kamsibenchiobi">LinkedIn</a>
+      </div>
+      <div class="accordion-item stagger-item">
+        <button class="accordion-header" onclick="this.parentElement.classList.toggle('open')" style="all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer;padding:22px 0">
+          <div style="display:flex;align-items:center;gap:18px;min-width:0">
+            <span class="acc-num" style="color:var(--color-accent);opacity:.3">02</span>
+            <div style="min-width:0"><h4 style="margin:0">Outside Collective</h4></div>
+          </div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px;flex:none;transition:transform .3s ease"><path d="m6 9 6 6 6-6"></path></svg>
+        </button>
+        <div class="accordion-body">
+          <div><p style="font-size:14px;opacity:.85;padding:0 0 22px;margin:0">Co-founded a DC community that builds in-person connection through recurring events, from picnics to a sold-out Poconos trip. I run its funnel, pricing and retention on data.</p></div>
+        </div>
+      </div>
+      <div class="accordion-item stagger-item">
+        <button class="accordion-header" onclick="this.parentElement.classList.toggle('open')" style="all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer;padding:22px 0">
+          <div style="display:flex;align-items:center;gap:18px;min-width:0">
+            <span class="acc-num" style="color:var(--color-accent);opacity:.3">03</span>
+            <div style="min-width:0"><h4 style="margin:0">Nigeria IDP Education Initiative</h4></div>
+          </div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px;flex:none;transition:transform .3s ease"><path d="m6 9 6 6 6-6"></path></svg>
+        </button>
+        <div class="accordion-body">
+          <div><p style="font-size:14px;opacity:.85;padding:0 0 22px;margin:0">Supported students displaced by the Boko Haram insurgency in Abuja: peer groups, aptitude testing, and data on learning gaps to target resources.</p></div>
+        </div>
+      </div>
+      <div class="accordion-item stagger-item">
+        <button class="accordion-header" onclick="this.parentElement.classList.toggle('open')" style="all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer;padding:22px 0">
+          <div style="display:flex;align-items:center;gap:18px;min-width:0">
+            <span class="acc-num" style="color:var(--color-accent);opacity:.3">04</span>
+            <div style="min-width:0"><h4 style="margin:0">Mentorship</h4></div>
+          </div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px;flex:none;transition:transform .3s ease"><path d="m6 9 6 6 6-6"></path></svg>
+        </button>
+        <div class="accordion-body">
+          <div><p style="font-size:14px;opacity:.85;padding:0 0 22px;margin:0">Mentor grades 6 to 12 at DC CHEC through workshops, career days and AP tutoring.</p></div>
         </div>
       </div>
     </div>
-  </section>
+    <a class="next-link" href="#skills">See my skills →</a>
+  </div>
+</section>
+</div>
+
+<!-- SKILLS + EDUCATION -->
+<div class="tab-panel" id="tab-skills">
+<section id="skills" class="reveal">
+  <div class="wrap">
+    <h6 class="eyebrow">SKILLS</h6>
+    <h2 style="margin-bottom:28px">Toolkit</h2>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-bottom:44px">
+      <div class="skill-col">
+        <h5>Strategy &amp; AI</h5>
+        <div class="tagrow">
+          <span class="tag tag-accent">AI governance</span>
+          <span class="tag tag-accent">AI rollout</span>
+          <span class="tag tag-accent">KPI design</span>
+          <span class="tag tag-accent">Process mapping</span>
+          <span class="tag tag-accent">Agile delivery</span>
+        </div>
+      </div>
+      <div class="skill-col">
+        <h5>Analysis</h5>
+        <div class="tagrow">
+          <span class="tag tag-neutral">Funnel &amp; retention</span>
+          <span class="tag tag-neutral">Dashboards</span>
+          <span class="tag tag-neutral">Automation workflows</span>
+          <span class="tag tag-neutral">Compliance metrics</span>
+        </div>
+      </div>
+      <div class="skill-col">
+        <h5>Languages</h5>
+        <div class="tagrow">
+          <span class="tag tag-outline">English (Native)</span>
+          <span class="tag tag-outline">French (Fluent)</span>
+        </div>
+      </div>
+    </div>
+
+    <h5 style="margin-bottom:12px">Stack</h5>
+    <div class="stack-row" style="margin-bottom:44px">
+      <span class="stack-chip"><span class="mono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><ellipse cx="12" cy="5" rx="8" ry="3"></ellipse><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"></path><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"></path></svg></span>SQL</span>
+      <span class="stack-chip"><span class="mono" style="font-size:9px">Py</span>Python</span>
+      <span class="stack-chip"><span class="mono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><path d="M5 18v-6M9 18V6M13 18v-9M17 18v-6M21 18v-3"></path></svg></span>Tableau</span>
+      <span class="stack-chip"><span class="mono" style="font-size:9px">Lk</span>Looker</span>
+      <span class="stack-chip"><span class="mono" style="font-size:9px">Ap</span>Appian</span>
+      <a class="stack-chip" href="https://github.com/K-B-C-04" target="_blank" rel="noopener"><span class="mono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><circle cx="6" cy="6" r="2"></circle><circle cx="6" cy="18" r="2"></circle><circle cx="18" cy="9" r="2"></circle><path d="M6 8v8M6 10c0 3 3 3 8 3"></path></svg></span>GitHub</a>
+      <span class="stack-chip"><span class="mono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><path d="M5 21h6L8 9z" fill="currentColor" stroke="none" opacity=".55"></path><path d="M9.2 3 3 15.2h6.4L12.5 9z" fill="currentColor" stroke="none"></path></svg></span>Jira &amp; Confluence</span>
+      <span class="stack-chip"><span class="mono" style="font-size:9px">GW</span>Google Workspace</span>
+      <span class="stack-chip"><span class="mono" style="font-size:9px">GCP</span>GCP</span>
+      <span class="stack-chip"><span class="mono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><path d="M12 2v20M4.4 6l15.2 12M19.6 6 4.4 18"></path></svg></span>Claude</span>
+      <span class="stack-chip"><span class="mono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><path d="M12 2c0 5-5 8-8 10 3 2 8 5 8 10 0-5 5-8 8-10-3-2-8-5-8-10z" fill="currentColor" stroke="none"></path></svg></span>Gemini</span>
+    </div>
+
+    <h5 style="margin-bottom:4px">Certifications &amp; programs</h5>
+    <div style="margin-bottom:20px">
+      <div class="cert-row"><div><div style="font-weight:600">AI Safety, Governance &amp; AGI Strategy</div><div class="card-meta">BlueDot Impact · 2025</div></div></div>
+      <div class="cert-row"><div><div style="font-weight:600">Forward Program</div><div class="card-meta">McKinsey &amp; Company · Oct–Dec 2025</div></div></div>
+      <div class="cert-row"><div><div style="font-weight:600">Appian Certified Analyst</div><div class="card-meta">Appian Corporation · 2024</div></div></div>
+      <div class="cert-row"><div><div style="font-weight:600">Atlassian Jira</div><div class="card-meta">Atlassian · 2024</div></div></div>
+      <div class="cert-row"><div><div style="font-weight:600">Web Development</div><div class="card-meta">CodePath · In progress</div></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="hr" style="margin:0"></div>
+
+<section id="education" class="reveal">
+  <div class="wrap">
+    <h6 class="eyebrow">EDUCATION</h6>
+    <h2 style="margin-bottom:28px">Degrees</h2>
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:20px">
+      <div class="card exp-card" style="padding:24px">
+        <h3>Master of Public Policy (STEM), Tech &amp; AI Policy</h3>
+        <div class="card-meta">American University · Washington, DC · Expected May 2028</div>
+      </div>
+      <div class="card exp-card" style="padding:24px">
+        <h3>B.S. Computer Engineering</h3>
+        <div class="card-meta">University of Southern Mississippi · Aug 2018 – May 2022</div>
+      </div>
+    </div>
+    <a class="next-link" href="#contact">Get in touch →</a>
+  </div>
+</section>
+</div>
+
+<!-- CONTACT -->
+<div class="tab-panel" id="tab-contact">
+<section id="contact" class="reveal">
+  <div class="wrap">
+    <h6 class="eyebrow">CONTACT</h6>
+    <h2 style="margin-bottom:8px">Let's talk.</h2>
+    <p style="opacity:.75;max-width:520px;margin:0 0 20px">Open to strategy and operations, AI transformation and AI governance roles in DC or remote.</p>
+    <div class="contact-list" style="max-width:520px;margin-bottom:24px">
+      <div class="contact-list-row"><span class="text-muted">Email</span><a href="mailto:kamsibenchiobi@gmail.com">kamsibenchiobi@gmail.com</a></div>
+      <div class="contact-list-row"><span class="text-muted">LinkedIn</span><a href="https://linkedin.com/in/kamsibenchiobi" target="_blank" rel="noopener">/in/kamsibenchiobi</a></div>
+      <div class="contact-list-row"><span class="text-muted">GitHub</span><a href="https://github.com/K-B-C-04" target="_blank" rel="noopener">github.com/K-B-C-04</a></div>
+    </div>
+    <a class="btn btn-primary" href="mailto:kamsibenchiobi@gmail.com">Get in touch</a>
+  </div>
+</section>
+</div>
 </main>
+<script>
+  (function(){
+    var params=new URLSearchParams(location.search);
+    var anim=params.get('anim')||'fade-up';
+    var speed=params.get('speed')||'600';
+    var clickFx=params.get('click')||'ripple';
+    var root=document.documentElement.style;
+    root.setProperty('--reveal-ms',speed+'ms');
+    if(anim==='zoom-in'){root.setProperty('--reveal-y','0px');root.setProperty('--reveal-x','0px');root.setProperty('--reveal-scale','.9');}
+    else if(anim==='slide-left'){root.setProperty('--reveal-x','44px');root.setProperty('--reveal-y','0px');root.setProperty('--reveal-scale','1');}
+    else{root.setProperty('--reveal-y','24px');root.setProperty('--reveal-x','0px');root.setProperty('--reveal-scale','1');}
+    if(clickFx!=='none'){
+      document.addEventListener('click',function(e){
+        var el=document.createElement('div');
+        el.style.cssText='position:fixed;left:'+e.clientX+'px;top:'+e.clientY+'px;width:18px;height:18px;margin:-9px;border-radius:50%;pointer-events:none;z-index:9999;';
+        if(clickFx==='pulse'){el.style.background='var(--color-accent,#333)';el.style.animation='click-pulse .5s ease-out forwards';}
+        else{el.style.border='2px solid var(--color-accent,#333)';el.style.animation='click-ripple .5s ease-out forwards';}
+        document.body.appendChild(el);
+        setTimeout(function(){el.remove();},520);
+      });
+    }
+  })();
 
-<footer>
-  <div class="wrap">Kamsi Ben Chiobi · Washington, DC · <a href="https://github.com/K-B-C-04">github.com/K-B-C-04</a></div>
-</footer>
+  function tick(){document.getElementById('clock').textContent=new Date().toLocaleTimeString('en-US',{hour:'2-digit',minute:'2-digit',timeZoneName:'short'});}
+  tick();setInterval(tick,30000);
 
-</body>
-</html>
+  // Reveal animations: re-run each time a tab opens
+  const io=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+  const io2=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io2.unobserve(e.target);}});},{threshold:.2});
+  function animate(panel){
+    panel.querySelectorAll('.reveal').forEach(el=>{el.classList.remove('in');io.observe(el);});
+    panel.querySelectorAll('.stagger-item').forEach((el,i)=>{el.classList.remove('in');el.style.transitionDelay=((i%3)*100)+'ms';io2.observe(el);});
+  }
+
+  // Tabs: #about, #experience, #projects, #impact, #skills, #contact
+  const TABS=['about','experience','projects','impact','skills','contact'];
+  function show(){
+    let t=(location.hash||'#about').slice(1);
+    if(!TABS.includes(t)) t='about';
+    TABS.forEach(n=>{
+      const p=document.getElementById('tab-'+n);
+      const on=n===t;
+      p.classList.toggle('active',on);
+      if(on) animate(p);
+    });
+    document.querySelectorAll('.nav-links a').forEach(a=>{
+      if(a.getAttribute('href')==='#'+t) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+    });
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',show);
+  show();
+</script>
+</body></html>
